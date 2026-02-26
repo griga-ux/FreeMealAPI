@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+    text-align: center;
+    padding: 30px;
+
+}
+
+.search-container {
+    margin-bottom: 25px;
+
+}
+
+input {
+    padding: 15px;
+    width: 220px;
+    font-size: 22px;
+}
+
+button {
+    padding: 13px 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+#mealsContainer {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    gap: 20px;
+}
+
+.meal-card {
+    width: 100%;
+    border: 10px;
+}
